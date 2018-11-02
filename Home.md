@@ -1,1 +1,1 @@
-Welcome to the **VetSim** wiki!
+Welcome to the **VetMedSim** wiki!
