@@ -1,4 +1,4 @@
- This page contains the list of all conventions that should be used while creating code for the **VetSim** project. Please note that any violation of those principles will most likely result in rejection of the pull request. We understand that this approach might seem harsh, but we find it worth the effort.
+ This page contains the list of all conventions that should be used while creating code for the **VetMedSim** project. Please note that any violation of those principles will most likely result in rejection of the pull request. We understand that this approach might seem harsh, but we find it worth the effort.
 
 # Rules
 
