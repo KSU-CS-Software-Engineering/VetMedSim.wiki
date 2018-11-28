@@ -9,13 +9,13 @@
 * _ReactionTimeThreshold_
   * the minimal time user has to hold finger on screen before _Drag_ or _Hold_ is recognized
   * the maximal time user can hold finger on display to be recognized as a _Tap_
-  * recommended value: **1,0**
+  * recommended value: **1.0**
 * _TapDifferenceTimeThreshold_
   * the maximal time that can pass in between multiple _Taps_ in a _Tap_ gesture
-  * recommended value: **0,1** (unless you need multiple taps)
+  * recommended value: **0.1** (unless you need multiple taps)
 * _StationaryTimeThreshold_
   * the maximal time that can _Drag_ gesture remain stationary before it ends and new _Hold_ gesture starts
-  * recommended value: **0,4**
+  * recommended value: **0.4**
 * _StationaryDistanceThreshold_
   * the maximal distance user can move their finger during _Hold_ gesture before it ends and new _Drag_ gesture starts
   * recommended value: **10**
