@@ -2,7 +2,7 @@
 
 ### Usage
 
- First, you should create an empty game object, attach _GestureHanlder_ script to it and configure the recognition constants, if your project doesn't contain one already. 
+ First, you should create an empty game object, attach _GestureHandler_ script to it and configure the recognition constants, if your project doesn't contain one already. 
 
  The recognition constants are the following:
 
