@@ -1,4 +1,4 @@
-Purpose of those wiki pages is to help current, and future team members with upholding set standards as well as understanding used mechanisms.
+The purpose of these wiki pages is to help current, and future team members for this project with maintaining set standards as well as understanding the used mechanisms.
 
 ## Content:
 * Writing code and maintaining the repository
