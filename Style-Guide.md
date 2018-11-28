@@ -145,15 +145,15 @@ foreach( var item in items )
 
  ## Additional rules
 
- There are few more additional rules, that do not fit into any of previous categories, so they were put in here.
+ There are a few more additional rules that do not fit into any of previous categories, so they were put in here.
 
  ### Namespaces
 
- Even tho **Unity** does not create namespaces by default, we decided to use them (so please do).
+ Even though **Unity** does not create namespaces by default, we decided to use them (so please do).
 
  ### Early returns
 
- To save some indentation during a lot of nesting, please use early return strategy demonstratedin following example:
+ To save some indentation during a lot of nesting, please use early return strategy demonstrated in the following example:
 
  **DO:**
 
