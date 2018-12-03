@@ -4,6 +4,7 @@ This page describes the architecture used to construct the main Clinic scene in 
 The following is the directory organization of the Clinic scene.  Individual objects are omitted to show the structure and preserve the shelf life of this page.  
 
 <details>
+<summary>Clinic Scene</summary>
 * Rooms
   * Waiting Room 1
     * Comfy Chairs
