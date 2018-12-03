@@ -94,7 +94,8 @@ and preserve the shelf life of this page.
 </details>
 
 ### Tile Palettes
-
+There are two palettes used for the tilemaps; _Walls Palette_ and _Floor Palette._  _The Walls Palette_ includes both the sprites for the _Walls Tilemap_ and _Wall Tops Tilemap._  The _Floor Palette_ holds the sprites from a few different sheets and includes the tiles for the indoor floors as well as the outdoor grass and paths.  
 
 
 ### Rooms
+The scene hierarchy is broken up into individual rooms to make editing and clear and encapsulated.  Certain rooms have child objects grouped into sub-directories so that certain foreground/background logic can be applied to allow the player to walk both behind and in front of them.  
