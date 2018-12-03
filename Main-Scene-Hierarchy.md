@@ -99,3 +99,6 @@ There are two palettes used for the tilemaps; _Walls Palette_ and _Floor Palette
 
 ### Rooms
 The scene hierarchy is broken up into individual rooms to make editing and clear and encapsulated.  Certain rooms have child objects grouped into sub-directories so that certain foreground/background logic can be applied to allow the player to walk both behind and in front of them.  
+
+### Prefabs
+Each object in the scene has a prefab.  Most of these prefabs have associated colliders; those which don't are items which are likely to only be set on top of other objects (e.g. stacks of papers, beakers.)  
