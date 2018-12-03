@@ -1,4 +1,4 @@
-``This page describes the architecture used to construct the main Clinic scene in Unity. It will explain the use of
+This page describes the architecture used to construct the main Clinic scene in Unity. It will explain the use of
 sprites and the Unity tile engine to construct the game's playable space, and the way the scene is organized.
 
 ### Scene Hierarchy
