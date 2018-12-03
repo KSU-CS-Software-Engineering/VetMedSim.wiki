@@ -6,3 +6,5 @@ The purpose of these wiki pages is to help current, and future team members for 
 * Mechanisms:
   * [Render Ordering](https://github.com/KSU-CS-Software-Engineering/VetMedSim/wiki/Render-Ordering)
   * [Gesture Handling](https://github.com/KSU-CS-Software-Engineering/VetMedSim/wiki/Gesture-Handling)
+* Scene construction in the Unity editor:
+  * [Main Scene Hierarchy](https://github.com/KSU-CS-Software-Engineering/VetMedSim/wiki/Main-Scene-Hierarchy)
