@@ -8,3 +8,5 @@ The purpose of these wiki pages is to help current, and future team members for 
   * [Gesture Handling](https://github.com/KSU-CS-Software-Engineering/VetMedSim/wiki/Gesture-Handling)
 * Scene construction in the Unity editor:
   * [Main Scene Hierarchy](https://github.com/KSU-CS-Software-Engineering/VetMedSim/wiki/Main-Scene-Hierarchy)
+*Architecture
+  * [Object Architecture](https://github.com/KSU-CS-Software-Engineering/VetMedSim/wiki/Architecture)
