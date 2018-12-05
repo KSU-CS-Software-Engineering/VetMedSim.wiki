@@ -9,4 +9,4 @@ The purpose of these wiki pages is to help current, and future team members for 
 * Scene construction in the Unity editor:
   * [Main Scene Hierarchy](https://github.com/KSU-CS-Software-Engineering/VetMedSim/wiki/Main-Scene-Hierarchy)
 * Architecture:
-  * [Object Architecture](https://github.com/KSU-CS-Software-Engineering/VetMedSim/wiki/Architecture)
+  * [Interactions](https://github.com/KSU-CS-Software-Engineering/VetMedSim/wiki/Interactions)
