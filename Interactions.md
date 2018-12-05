@@ -1,6 +1,6 @@
 # Architecture
 
-This page is to describe the decision process on our sprite/interactive architecture. We’ve decided to make an `InteractiveObject` Interface to handle the basic actions for objects in the game such as desks, kennels, tables, and eventually other sprites such as animals or other players. The future plan is to create an interface for animals and usable equipment but as for now we will be keeping it simple for the BETA version. These interfaces will communicate with the `interactiveOject` interface later on down the line. 
+This page is to describe the decision process on our sprite/interactive architecture. We’ve decided to make an `InteractiveObject` Interface to handle the basic actions for objects in the game such as desks, kennels, tables, and eventually other sprites such as animals or other players. The future plan is to create an interface for animals and usable equipment but as for now we will be keeping it simple for the BETA version. These interfaces will communicate with the `InteractiveOject` interface later on down the line. 
 
 As far as communication handlers for the sprite, we’ve found a good reference link with the calls we will need for the communication between multiple objects. 
 
