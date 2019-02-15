@@ -1,4 +1,4 @@
-The purpose of these wiki pages is to help current, and future team members for this project with maintaining set standards as well as understanding the used mechanisms.
+The purpose of these wiki pages is to help current, and future team members for this project with maintaining set standards as well as understanding the used mechanisms. For more notes and information regarding the specifications and meeting notes, refer to [this Google Docs page](https://docs.google.com/document/d/13AxOUp9ngioKw6xBzA3w5mod-s3LIdm3w4Ra49axbR0/edit).
 
 ## Content:
 * Writing code and maintaining the repository
